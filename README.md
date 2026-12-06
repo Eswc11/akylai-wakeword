@@ -46,6 +46,7 @@ training/adelya/                  ← вспомогательные скрип�
 ```bash
 git clone https://github.com/thezholdoshbekov/openww-AkylAi.git
 git clone https://github.com/Eswc11/akylai-wakeword.git
+mkdir -p openww-AkylAi/training/akylai_fix
 cp akylai-wakeword/training/akylai_fix/live_test.py akylai-wakeword/models/akylai_final.onnx openww-AkylAi/training/akylai_fix/
 cd openww-AkylAi
 python3 -m venv venv && source venv/bin/activate     # Windows: venv\Scripts\activate
