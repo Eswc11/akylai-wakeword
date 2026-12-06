@@ -1,0 +1,10 @@
+# Живой тест с микрофона и использование модели (training/akylai_fix/live_test.py).
+# openwakeword берётся из репозитория команды openww-AkylAi (скрипт кладётся в его training/akylai_fix/).
+numpy
+onnxruntime>=1.10
+scipy
+scikit-learn
+requests
+tqdm
+sounddevice
+soundfile

@@ -1,0 +1,11 @@
+# Сборка данных, оценка и обучение (поверх requirements.txt).
+-r requirements.txt
+torch
+torchaudio
+onnx
+pyarrow
+pyyaml
+huggingface_hub
+librosa
+# генерация KaniTTS-данных (gen_kani.py): kani-tts, transformers
+# само обучение openwakeword (train.py) — в Colab, см. training/akylai_fix/colab_r5.py и colab_train.ipynb
