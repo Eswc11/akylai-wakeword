@@ -1,5 +1,5 @@
 # Round 11 (Colab cell): рецепт r10 (local_r10.py --nv vc,clone) + позитивы «дальнее поле» и «гул голосов».
-# Слабое место на Arena — farfield/babble. Аугментация делается здесь, в Colab:
+# Слабое место — дальнее поле (farfield) и фоновая речь (babble). Аугментация делается здесь, в Colab:
 #   far: эхо комнаты (OpenSLR 28 RIR: medium/large room + real), затухание 0.1-0.6, шум SNR 0-15 дБ;
 #   bab: 3-6 говорящих (Common Voice ky, не тестовые дикторы) SNR 0-10 дБ, эхо с p=0.5.
 # Drive: MyDrive/akylai_fix/{akylai_upload.zip, r5, r9, r10, r11}. VARIANTS: [(name, max_negative_weight, layer)].
