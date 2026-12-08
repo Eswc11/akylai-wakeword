@@ -225,7 +225,7 @@ def cmd_slice():
             if kind == "pos":
                 if not in_ctx:
                     continue
-            elif in_ctx or POS_RE.search(norm(asr(seg))):
+            elif in_ctx or (os.environ.get("RECHECK", "1") == "1" and POS_RE.search(norm(asr(seg)))):
                 continue
             peak = np.abs(seg).max()
             seg = seg / peak * np.random.uniform(0.3, 0.95) if peak > 0 else seg
